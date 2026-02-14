@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELECTRO-CMT | Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:'Cairo',sans-serif;
+background:linear-gradient(135deg,#071a3a,#0d2c6c,#0f3f91);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:40px 20px;
+animation:fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+margin:5px 0;
+font-size:26px;
+}
+
+.gold{
+color:#d4af37;
+}
+
+.btn{
+display:block;
+width:90%;
+max-width:340px;
+margin:15px auto;
+padding:15px;
+border-radius:50px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+transition:0.3s;
+border:2px solid #d4af37;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #d4af37;
+}
+
+.whatsapp{background:#25D366;color:white;}
+.facebook{background:#1877F2;color:white;}
+.instagram{background:#E1306C;color:white;}
+.tiktok{background:#E1306C;color:white;}
+.call{background:#1e88e5;color:white;}
+.offer{background:#0d47a1;color:white;}
+
+.calculator{
+margin-top:40px;
+padding:20px;
+border:1px solid #d4af37;
+border-radius:20px;
+max-width:350px;
+margin-left:auto;
+margin-right:auto;
+}
+
+input{
+padding:10px;
+width:80%;
+border-radius:10px;
+border:none;
+margin:10px 0;
+text-align:center;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:#d4af37;
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+.map{
+margin-top:30px;
+border-radius:20px;
+overflow:hidden;
+}
+
+.footer{
+margin-top:30px;
+font-size:14px;
+color:#d4af37;
+}
+</style>
+
+<script>
+function calculate(){
+let price = document.getElementById("price").value;
+let months = document.getElementById("months").value;
+if(price && months){
+let result = (price / months).toFixed(2);
+document.getElementById("result").innerHTML = 
+"القسط الشهري تقريباً: " + result + " دج";
+}
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>الكتروميناجي سي ام تي</h1>
+<h1 class="gold">ELECTRO-CMT ⚡</h1>
+<p class="gold">📍   الجزائر - برج البحري</p>
+
+
+<a class="btn offer" href="
+https://docs.google.com/forms/d/e/1FAIpQLScdsrro5RLl_tErWFrrcRlJZfiD39a9rk75HvAFFMn6rinsEA/viewform?usp=p" target="_blank">
+📝 اطلب بالتقسيط الآن
+</a>
+<a class="btn whatsapp" href="https://wa.me/213770604488" target="_blank">📲 راسلنا واتساب</a>
+<a class="btn facebook" href="https://www.facebook.com/share/1a9mH8oF3K/">📘 فيسبوك</a>
+<a class="btn TikTok" href="https://www.tiktok.com/@.cmt.elec?_r=1&_t=ZS-93vDtW2uBgF">📘 تيك توك</a>
+
+<a class="btn instagram" href="#">📸 إنستغرام</a>
+<a class="btn call" href="tel:0770604488">📞 اتصال مباشر</a>
+
+
+<div class="form-box">
+<h3 class="gold">📝 اطلب بالتقسيط الآن</h3>
+<input type="text" id="name" placeholder="اسمك الكامل">
+<input type="text" id="product" placeholder="اسم المنتج">
+<input type="number" id="months" placeholder="عدد الأشهر">
+<br>
+<button onclick="sendOrder()">إرسال الطلب</button>
+</div>
+
+<div class="counter" id="counter">
+عدد المهتمين اليوم: 0
+</div>
+
+<div class="map">
+<iframe 
+src="https://www.google.com/maps?q=برج البحري&output=embed"
+width="100%" height="250" style="border:0;">
+</iframe>
+</div>
+
+<div class="footer">
+الجودة • الثقة • الراحة 👑  
+قسط وتهنى – دار الراحة 💙
+</div>
+
+</div>
+
+</body>
+</html>
